@@ -21,7 +21,7 @@ A complete Flutter Indian Recipe App with authentic Indian cuisine, modern UI de
 
 1. **Clone or download the project**
    ```bash
-   git clone https://github.com/bhartisahu09/Receipe_App_Firebase
+   git clone https://github.com/bhartisahu09/Reciepe-App-Firebase-Integration
    cd recipe_app
    ```
 
